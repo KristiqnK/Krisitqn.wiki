@@ -1,1 +1,1 @@
-move
+move (за Windows) или mv (за Unix/Linux): Премества файл или директория. Например, move file1.txt Folder1 ще премести "file1.txt" в директорията "Folder1".
