@@ -1,1 +1,1 @@
-copy
+(за Windows) или cp (за Unix/Linux): Копира файл. Например, copy file1.txt file2.txt ще копира съдържанието на "file1.txt" в "file2.txt".
